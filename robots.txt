@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://haoranchenguoft.github.io/sitemap.xml

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 860" role="img" aria-labelledby="cloud-title cloud-desc">
+<title id="cloud-title">Words from student feedback</title>
+<desc id="cloud-desc">Repeated words and phrases in all 25 written responses across the Summer 2024 and Winter 2025 GGR437 course evaluations. Larger words occur more often.</desc>
+<rect width="1600" height="860" fill="#f2f3ec"/>
+<text x="567" y="480" font-family="Georgia,serif" font-weight="bold" font-size="129" fill="#8b6336">lecture</text>
+<text x="531" y="362" font-family="Georgia,serif" font-weight="bold" font-size="116" fill="#49644a">question</text>
+<text x="681" y="600" font-family="Georgia,serif" font-weight="bold" font-size="104" fill="#174438">good</text>
+<text x="282" y="602" font-family="Georgia,serif" font-weight="bold" font-size="104" fill="#174438">helpful</text>
+<text x="964" y="574" font-family="Georgia,serif" font-weight="bold" font-size="92" fill="#2e6551">ask</text>
+<text x="1053" y="472" font-family="Georgia,serif" font-weight="bold" font-size="92" fill="#174438">help</text>
+<text x="559" y="697" font-family="Georgia,serif" font-weight="bold" font-size="79" fill="#8b6336">assignment</text>
+<text x="350" y="464" font-family="Georgia,serif" font-weight="bold" font-size="79" fill="#49644a">class</text>
+<text x="650" y="230" font-family="Georgia,serif" font-weight="bold" font-size="66" fill="#52695e">available</text>
+<text x="389" y="385" font-family="Georgia,serif" font-weight="bold" font-size="66" fill="#39556a">fair</text>
+<text x="1081" y="364" font-family="Georgia,serif" font-weight="bold" font-size="66" fill="#39556a">lab</text>
+<text x="611" y="160" font-family="Georgia,serif" font-weight="bold" font-size="66" fill="#52695e">office hours</text>
+<text x="570" y="779" font-family="Georgia,serif" font-weight="bold" font-size="66" fill="#8b6336">understanding</text>
+<text x="246" y="316" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#49644a">approach</text>
+<text x="972" y="230" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#39556a">assistance</text>
+<text x="1145" y="541" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#39556a">code</text>
+<text x="1071" y="294" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#49644a">concept</text>
+<text x="332" y="230" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#49644a">discussion</text>
+<text x="1049" y="635" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#174438">easy</text>
+<text x="1213" y="364" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#52695e">email</text>
+<text x="251" y="383" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#49644a">goat</text>
+<text x="240" y="675" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#8b6336">knowledge</text>
+<text x="1192" y="606" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#39556a">material</text>
+<text x="256" y="167" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#174438">opportunity</text>
+<text x="117" y="460" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#8b6336">reading</text>
+<text x="1280" y="464" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#174438">teaching</text>
+<text x="1051" y="688" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#49644a">test</text>
+<text x="1293" y="547" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#52695e">theory</text>
+<text x="1044" y="171" font-family="Georgia,serif" font-weight="bold" font-size="54" fill="#2e6551">video</text>
+</svg>

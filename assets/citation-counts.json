@@ -1,0 +1,38 @@
+{
+  "checked": "2026-10-13",
+  "records": [
+    {
+      "doi": "10.1002/ldr.4281",
+      "count": 22,
+      "source": "Crossref as displayed by Wiley",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/ldr.4281",
+      "checked": "2026-10-13",
+      "verification": "Indexed publisher metrics; crawled September 2026, not a live total."
+    },
+    {
+      "doi": "10.1016/j.landusepol.2022.106019",
+      "count": 69,
+      "source": "ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264837722000461",
+      "checked": "2026-10-13",
+      "verification": "Manually checked on ScienceDirect and supplied by Haoran Cheng on 13 October 2026; not independently retrieved by the assistant."
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2021.150053",
+      "count": 197,
+      "source": "ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0048969721051287",
+      "checked": "2026-10-13",
+      "verification": "Manually checked on ScienceDirect and supplied by Haoran Cheng on 13 October 2026; not independently retrieved by the assistant."
+    },
+    {
+      "doi": "10.1016/j.scitotenv.2021.149697",
+      "count": 189,
+      "source": "ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0048969721047720",
+      "checked": "2026-10-13",
+      "verification": "Manually checked on ScienceDirect and supplied by Haoran Cheng on 13 October 2026; not independently retrieved by the assistant."
+    }
+  ],
+  "display": "Plain citation counts alongside journal details; no citation-count hyperlinks or provider labels."
+}

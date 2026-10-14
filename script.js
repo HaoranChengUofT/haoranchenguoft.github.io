@@ -35,20 +35,21 @@
   document.querySelector('#current-year').textContent = new Date().getFullYear();
 
   const photos = {
+    'isprs-volunteer-2026': ['Haoran with fellow volunteers and organisers at ISPRS Congress.', 'ISPRS Congress volunteer · Summer 2026. Photo: Frances Leung.'],
     'field-2023': ['Researchers collecting vegetation measurements during the 2023 field campaign.', 'Field campaign · Summer 2023. Photo: Peter Ge.'],
     'field-2024': ['Haoran conducting field measurements in a meadow.', 'Field campaign · Summer 2024. Photo: Ryan Siu.'],
-    'ta-award-2024': ['Haoran at the department award ceremony.', 'GGE department award ceremony · 2024. Photo: Peter Ge.'],
+    'ta-award-2024': ['Haoran at the department award ceremony.', 'GGE department award ceremony · Winter 2024. Photo: Peter Ge.'],
     'ggr278-2024': ['Haoran teaching a GGR278 GIS lab tutorial.', 'GGR278 lab tutorial · Fall 2024. Photo: Jenny Cui.'],
     'sage-2024': ['Haoran giving a SAGE guest lecture.', 'SAGE guest lecture · Fall 2024. Photo: Jack Cheng.'],
     'ggr335-2024': ['Haoran leading a GGR335 lab tutorial.', 'GGR335 lab tutorial · Fall 2024. Photo: Carolyne Qiang.'],
     'ggr437-2024': ['Haoran leading a GGR437 lecture.', 'GGR437 lecture · Summer 2024. Photo: Xinyuan Yu.'],
-    'lab-dinner-2023': ['Lab members at a restaurant.', 'Lab dinner · Fall 2023.'],
-    'lab-climbing-2024': ['Lab members at an indoor climbing wall.', 'Lab team building activity · Fall 2024.'],
-    'aag-2024': ['Haoran presenting at AAG 2024.', 'Oral presentation at AAG · 2024. Photo: Yuhong He.'],
-    'agu-2025': ['Haoran speaking at a podium at AGU 2025.', 'Oral presentation at AGU · December 2025. Photo: Song Jiang.'],
-    'isprs-talk-2026': ['Haoran giving an oral presentation at ISPRS Congress.', 'Oral presentation at ISPRS · July 2026. Photo: Ryan Siu.'],
-    'isprs-poster-2026': ['Haoran discussing his research beside an ISPRS poster.', 'Poster presentation at ISPRS · July 2026. Photo: Ryan Siu.'],
-    'sttpa-2023': ['Conference session co-chairs at STTPA.', 'STTPA conference session co-chair · October 2023. Photo: Yuhong He.']
+    'lab-dinner-2023': ['Lab members at a restaurant.', 'Lab dinner · Fall 2023. Photo: Haoran Cheng.'],
+    'lab-climbing-2024': ['Lab members at an indoor climbing wall.', 'Lab team building activity · Fall 2024. Photo: Haoran Cheng.'],
+    'aag-2024': ['Haoran presenting at AAG 2024.', 'Oral presentation at AAG · Winter 2024. Photo: Yuhong He.'],
+    'agu-2025': ['Haoran speaking at a podium at AGU 2025.', 'Oral presentation at AGU · Fall 2025. Photo: Song Jiang.'],
+    'isprs-talk-2026': ['Haoran giving an oral presentation at ISPRS Congress.', 'Oral presentation at ISPRS · Summer 2026. Photo: Ryan Siu.'],
+    'isprs-poster-2026': ['Haoran discussing his research beside an ISPRS poster.', 'Poster presentation at ISPRS · Summer 2026. Photo: Ryan Siu.'],
+    'sttpa-2023': ['Conference session co-chairs at STTPA.', 'STTPA conference session co-chair · Fall 2023. Photo: Yuhong He.']
   };
   const dialog = document.querySelector('#photo-dialog');
   let openedFrom = null;
@@ -104,7 +105,7 @@
     ],
     [
         "aag-2024",
-        "AAG presentation · 2024",
+        "AAG presentation · Winter 2024",
         "Photo: Yuhong He",
         "Haoran giving a research presentation at AAG."
     ],
@@ -122,19 +123,19 @@
     ],
     [
         "agu-2025",
-        "AGU presentation · 2025",
+        "AGU presentation · Fall 2025",
         "Photo: Song Jiang",
         "Haoran presenting at the AGU meeting in December 2025."
     ],
     [
         "isprs-talk-2026",
-        "ISPRS presentation · 2026",
+        "ISPRS presentation · Summer 2026",
         "Photo: Ryan Siu",
         "Haoran presenting at ISPRS Congress 2026."
     ],
     [
         "isprs-poster-2026",
-        "ISPRS poster · 2026",
+        "ISPRS poster · Summer 2026",
         "Photo: Ryan Siu",
         "Haoran discussing his urban vegetation poster."
     ]
